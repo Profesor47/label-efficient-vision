@@ -1,0 +1,11 @@
+method,per_class,seed,acc,steps,train_s
+ResNet from scratch,5,0,0.2392,400,100.5
+ResNet from scratch,5,1,0.2257,400,153.9
+ResNet from scratch,5,2,0.2299,400,101.7
+ResNet from scratch,10,0,0.2666,400,392.4
+ResNet from scratch,10,1,0.2608,400,344.6
+ResNet from scratch,10,2,0.2605,400,327.2
+ResNet from scratch,25,0,0.3606,400,583.7
+ResNet from scratch,50,0,0.452,400,235.0
+ResNet from scratch,100,0,0.548,400,188.7
+ResNet from scratch,250,0,0.6803,1000,591.9

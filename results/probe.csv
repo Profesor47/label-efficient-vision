@@ -1,0 +1,94 @@
+method,per_class,seed,acc
+DINOv2 + linear probe,1,0,0.5732
+DINOv2 + k-NN,1,0,0.5977
+Pixels + k-NN,1,0,0.1725
+DINOv2 + linear probe,1,1,0.5533
+DINOv2 + k-NN,1,1,0.5602
+Pixels + k-NN,1,1,0.1516
+DINOv2 + linear probe,1,2,0.6732
+DINOv2 + k-NN,1,2,0.6896
+Pixels + k-NN,1,2,0.1713
+DINOv2 + linear probe,2,0,0.7805
+DINOv2 + k-NN,2,0,0.7412
+Pixels + k-NN,2,0,0.1255
+DINOv2 + linear probe,2,1,0.7848
+DINOv2 + k-NN,2,1,0.7963
+Pixels + k-NN,2,1,0.1488
+DINOv2 + linear probe,2,2,0.7425
+DINOv2 + k-NN,2,2,0.731
+Pixels + k-NN,2,2,0.1794
+DINOv2 + linear probe,5,0,0.8928
+DINOv2 + k-NN,5,0,0.8614
+Pixels + k-NN,5,0,0.1628
+DINOv2 + linear probe,5,1,0.8508
+DINOv2 + k-NN,5,1,0.8314
+Pixels + k-NN,5,1,0.1834
+DINOv2 + linear probe,5,2,0.8622
+DINOv2 + k-NN,5,2,0.839
+Pixels + k-NN,5,2,0.1792
+DINOv2 + linear probe,10,0,0.9058
+DINOv2 + k-NN,10,0,0.8811
+Pixels + k-NN,10,0,0.1625
+DINOv2 + linear probe,10,1,0.9058
+DINOv2 + k-NN,10,1,0.8736
+Pixels + k-NN,10,1,0.1925
+DINOv2 + linear probe,10,2,0.9087
+DINOv2 + k-NN,10,2,0.8778
+Pixels + k-NN,10,2,0.1959
+DINOv2 + linear probe,25,0,0.9334
+DINOv2 + k-NN,25,0,0.9097
+Pixels + k-NN,25,0,0.1869
+DINOv2 + linear probe,25,1,0.9306
+DINOv2 + k-NN,25,1,0.907
+Pixels + k-NN,25,1,0.2021
+DINOv2 + linear probe,25,2,0.9353
+DINOv2 + k-NN,25,2,0.9158
+Pixels + k-NN,25,2,0.2246
+DINOv2 + linear probe,50,0,0.9391
+DINOv2 + k-NN,50,0,0.9171
+Pixels + k-NN,50,0,0.2311
+DINOv2 + linear probe,50,1,0.9348
+DINOv2 + k-NN,50,1,0.9224
+Pixels + k-NN,50,1,0.2312
+DINOv2 + linear probe,50,2,0.9394
+DINOv2 + k-NN,50,2,0.9145
+Pixels + k-NN,50,2,0.2341
+DINOv2 + linear probe,100,0,0.9434
+DINOv2 + k-NN,100,0,0.9243
+Pixels + k-NN,100,0,0.2706
+DINOv2 + linear probe,100,1,0.9469
+DINOv2 + k-NN,100,1,0.9305
+Pixels + k-NN,100,1,0.2502
+DINOv2 + linear probe,100,2,0.9477
+DINOv2 + k-NN,100,2,0.9319
+Pixels + k-NN,100,2,0.2562
+DINOv2 + linear probe,250,0,0.9522
+DINOv2 + k-NN,250,0,0.9417
+Pixels + k-NN,250,0,0.2802
+DINOv2 + linear probe,250,1,0.9518
+DINOv2 + k-NN,250,1,0.9427
+Pixels + k-NN,250,1,0.2846
+DINOv2 + linear probe,250,2,0.9517
+DINOv2 + k-NN,250,2,0.9429
+Pixels + k-NN,250,2,0.2795
+DINOv2 + linear probe,500,0,0.9563
+DINOv2 + k-NN,500,0,0.9483
+Pixels + k-NN,500,0,0.2967
+DINOv2 + linear probe,500,1,0.9575
+DINOv2 + k-NN,500,1,0.9475
+Pixels + k-NN,500,1,0.2922
+DINOv2 + linear probe,500,2,0.9563
+DINOv2 + k-NN,500,2,0.9484
+Pixels + k-NN,500,2,0.2982
+DINOv2 + linear probe,1000,0,0.9586
+DINOv2 + k-NN,1000,0,0.9535
+Pixels + k-NN,1000,0,0.3131
+DINOv2 + linear probe,1000,1,0.9598
+DINOv2 + k-NN,1000,1,0.9506
+Pixels + k-NN,1000,1,0.3143
+DINOv2 + linear probe,1000,2,0.9604
+DINOv2 + k-NN,1000,2,0.9518
+Pixels + k-NN,1000,2,0.3238
+DINOv2 + linear probe,4500,0,0.9662
+DINOv2 + k-NN,4500,0,0.962
+Pixels + k-NN,4500,0,0.3601
